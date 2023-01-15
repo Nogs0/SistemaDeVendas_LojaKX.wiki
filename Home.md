@@ -22,4 +22,4 @@ E digitar a seguinte linha:
 
 Onde, tendo seguido os últimos passos de acordo, será criado o banco de dados da aplicação em sua máquina, permitindo que as operações básicas sejam realizadas.
 
-Pronto! Agora você possui tudo que a solução precisa para ser '_Solucionada_' em seu computador!
+Pronto! Agora você possui tudo que a solução precisa para ser Executada em seu computador!
