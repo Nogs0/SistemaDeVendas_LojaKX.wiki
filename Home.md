@@ -1,4 +1,4 @@
-**Aqui te mostrarei de uma melhor maneira como podemos colocar tudo isso para funcionar!**
+# **Aqui te mostrarei de uma melhor maneira como podemos colocar tudo isso para funcionar!**
 
 O primeiro passo para conseguir fazer o Sistema de Vendas funcionar em sua máquina, é:
 
